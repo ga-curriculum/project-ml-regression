@@ -60,7 +60,7 @@ Before you begin working on this project, please do the following:
 
 ## The Modeling Process
 
-1. Explroe the data sets provided.
+1. Explore the data sets provided.
 2. Generate your regression model using the training data. We expect that within this process, you'll be making use of:
     - Train-test split
     - Cross-validation / grid searching for hyperparameters
